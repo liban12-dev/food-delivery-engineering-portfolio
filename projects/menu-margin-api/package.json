@@ -1,0 +1,18 @@
+{
+  "name": "menu-margin-api",
+  "version": "1.0.0",
+  "description": "Menu recommendation API for food delivery restaurant economics.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "food-delivery",
+    "node",
+    "api",
+    "portfolio"
+  ],
+  "license": "MIT"
+}
+

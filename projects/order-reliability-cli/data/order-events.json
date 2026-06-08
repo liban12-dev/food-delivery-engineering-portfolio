@@ -1,0 +1,11 @@
+[
+  { "orderId": "1001", "restaurant": "Stack Burger", "courier": "C12", "promisedMinutes": 34, "actualMinutes": 31, "status": "delivered", "delayDriver": null },
+  { "orderId": "1002", "restaurant": "Saffron Box", "courier": "C09", "promisedMinutes": 38, "actualMinutes": 47, "status": "delivered", "delayDriver": "kitchen_delay" },
+  { "orderId": "1003", "restaurant": "Green Fork", "courier": "C12", "promisedMinutes": 29, "actualMinutes": 28, "status": "delivered", "delayDriver": null },
+  { "orderId": "1004", "restaurant": "Pizza Foundry", "courier": "C18", "promisedMinutes": 42, "actualMinutes": 55, "status": "delivered", "delayDriver": "courier_wait" },
+  { "orderId": "1005", "restaurant": "Stack Burger", "courier": "C03", "promisedMinutes": 33, "actualMinutes": 35, "status": "delivered", "delayDriver": "traffic" },
+  { "orderId": "1006", "restaurant": "Saffron Box", "courier": "C09", "promisedMinutes": 36, "actualMinutes": null, "status": "cancelled", "delayDriver": "restaurant_rejected" },
+  { "orderId": "1007", "restaurant": "Green Fork", "courier": "C22", "promisedMinutes": 27, "actualMinutes": 26, "status": "delivered", "delayDriver": null },
+  { "orderId": "1008", "restaurant": "Pizza Foundry", "courier": "C18", "promisedMinutes": 39, "actualMinutes": 41, "status": "delivered", "delayDriver": "courier_wait" }
+]
+

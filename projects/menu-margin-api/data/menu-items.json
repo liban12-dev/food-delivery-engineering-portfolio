@@ -1,0 +1,63 @@
+[
+  {
+    "restaurantId": "stack-burger",
+    "restaurantName": "Stack Burger",
+    "itemId": "classic-stack",
+    "name": "Classic Stack Burger",
+    "price": 9.5,
+    "cost": 3.25,
+    "ordersLast30Days": 1280,
+    "prepMinutes": 11,
+    "refundRate": 0.018,
+    "deliveryIssueRate": 0.031
+  },
+  {
+    "restaurantId": "stack-burger",
+    "restaurantName": "Stack Burger",
+    "itemId": "loaded-fries",
+    "name": "Loaded Fries",
+    "price": 5.25,
+    "cost": 2.85,
+    "ordersLast30Days": 740,
+    "prepMinutes": 9,
+    "refundRate": 0.041,
+    "deliveryIssueRate": 0.052
+  },
+  {
+    "restaurantId": "saffron-box",
+    "restaurantName": "Saffron Box",
+    "itemId": "chicken-biryani",
+    "name": "Chicken Biryani",
+    "price": 11.95,
+    "cost": 4.35,
+    "ordersLast30Days": 930,
+    "prepMinutes": 17,
+    "refundRate": 0.016,
+    "deliveryIssueRate": 0.028
+  },
+  {
+    "restaurantId": "green-fork",
+    "restaurantName": "Green Fork",
+    "itemId": "protein-bowl",
+    "name": "Protein Bowl",
+    "price": 10.25,
+    "cost": 5.1,
+    "ordersLast30Days": 510,
+    "prepMinutes": 8,
+    "refundRate": 0.012,
+    "deliveryIssueRate": 0.019
+  },
+  {
+    "restaurantId": "pizza-foundry",
+    "restaurantName": "Pizza Foundry",
+    "itemId": "margherita-12",
+    "name": "12 inch Margherita",
+    "price": 8.95,
+    "cost": 2.6,
+    "ordersLast30Days": 1120,
+    "prepMinutes": 21,
+    "refundRate": 0.024,
+    "deliveryIssueRate": 0.044
+  }
+]
+

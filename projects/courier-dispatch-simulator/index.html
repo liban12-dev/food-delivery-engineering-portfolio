@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Courier Dispatch Simulator</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workbench" aria-label="Courier dispatch simulator">
+        <header class="toolbar">
+          <div>
+            <p class="eyebrow">Marketplace Operations</p>
+            <h1>Courier Dispatch Simulator</h1>
+          </div>
+          <div class="actions">
+            <button id="pauseBtn" type="button" aria-label="Pause simulation">Pause</button>
+            <button id="resetBtn" type="button" aria-label="Reset simulation">Reset</button>
+          </div>
+        </header>
+
+        <section class="control-strip" aria-label="Simulation controls">
+          <label>
+            Strategy
+            <select id="strategySelect">
+              <option value="balanced">ETA-balanced</option>
+              <option value="nearest">Nearest courier</option>
+              <option value="capacity">Capacity-aware</option>
+            </select>
+          </label>
+          <label>
+            Orders/min
+            <input id="orderRate" type="range" min="2" max="18" value="9">
+            <output id="orderRateValue">9</output>
+          </label>
+          <label>
+            Couriers
+            <input id="courierCount" type="range" min="4" max="18" value="10">
+            <output id="courierCountValue">10</output>
+          </label>
+          <label>
+            Traffic
+            <input id="traffic" type="range" min="1" max="5" value="2">
+            <output id="trafficValue">2</output>
+          </label>
+        </section>
+
+        <section class="main-grid">
+          <div class="map-panel">
+            <canvas id="mapCanvas" width="980" height="650" aria-label="Live courier dispatch map"></canvas>
+          </div>
+          <aside class="metrics-panel" aria-label="Operational metrics">
+            <div class="metric">
+              <span>Avg ETA</span>
+              <strong id="avgEta">0m</strong>
+            </div>
+            <div class="metric">
+              <span>SLA Risk</span>
+              <strong id="slaRisk">0%</strong>
+            </div>
+            <div class="metric">
+              <span>Utilization</span>
+              <strong id="utilization">0%</strong>
+            </div>
+            <div class="metric">
+              <span>Completed</span>
+              <strong id="completed">0</strong>
+            </div>
+            <div class="feed" id="eventFeed" aria-label="Simulation event feed"></div>
+          </aside>
+        </section>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
+
